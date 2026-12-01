@@ -10,10 +10,10 @@ const timeline = [
     roles: [
       {
         what: "Software Engineer II",
-        meta: "Marketplace Seller Performance, July 2026 – now",
-        headline: "Frontend owner for Seller Performance.",
+        meta: "Marketplace, July 2026 – now",
+        headline: "Frontend owner for a seller-facing product.",
         detail:
-          "Seller Performance enables Walmart Marketplace sellers to track how they're doing. I own its frontend and the frontend of a separate internal tool our teams use to manage order performance data, and I work on the backend behind both.",
+          "I own the frontend of the tool Walmart Marketplace sellers use to track how they're doing, and of a separate internal tool our teams use to manage order performance data. I also work on the backend behind both.",
       },
       {
         what: "Software engineering intern",
